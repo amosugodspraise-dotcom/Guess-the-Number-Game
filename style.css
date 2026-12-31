@@ -1,0 +1,114 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+
+.title {
+    text-align: center;
+    box-shadow: 0 0 2px black;
+    padding: 3px 3px 5px;
+    width: 90%;
+    height: 10%;
+    font-size: 3rem;
+}
+
+.calculator {
+    margin: 20px;
+    display: grid;
+    width: 60%;
+    border: 2px solid black;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas: 
+    "free free free free"
+    "clear backspace percentage comma"
+    "no9 no8 no7 times"
+    "no6 no5 no4 minus"
+    "no1 no2 no3 plus"
+    "dot no0 slash equal";
+}
+
+.box {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    padding: 8px;
+    font-size: 2rem;
+    border: 1px solid black;
+}
+
+.free {
+    grid-area: free;
+}
+.clear {
+    color: red;
+    grid-area: clear;
+}
+.backspace {
+    grid-area: backspace;
+}
+.percentage {
+    grid-area: percentage;
+}
+.comma {
+    grid-area: comma;
+}
+.no9 {
+    grid-area: no9;
+}
+.no8 {
+    grid-area: no8;
+}
+.n07 {
+    grid-area: no7;
+}
+.times {
+    grid-area: times;
+}
+.no6 {
+    grid-area: no6;
+}
+.no5 {
+    grid-area: no5;
+}
+.no4 {
+    grid-area: no4;
+}
+.minus {
+    grid-area: minus;
+}
+.no3 {
+    grid-area: no3;
+}
+.no2 {
+    grid-area: no2;
+}
+.no1 {
+    grid-area: no1;
+}
+.plus {
+    grid-area: plus;
+}
+.dot {
+    grid-area: dot;
+}
+.no0 {
+    grid-area: no0;
+}
+.slash {
+    grid-area: slash;
+}
+.equal {
+    grid-area: equal;
+}
