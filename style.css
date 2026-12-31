@@ -1,0 +1,88 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    /* background-color: aqua; */
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+
+.top {
+    background-color: blueviolet;
+    border-radius: 0 0 40% 40%;
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: bisque;
+    text-shadow: 2px 4px 3px black;
+    text-align: center;
+    padding: 3px;
+    width: 90%;
+    font-size: 3.2rem;
+}
+
+p {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    margin: 20px 20px 0;
+    font-size: 2rem;
+}
+
+#min, #max {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    font-size: 2rem;
+    color: aquamarine;
+    margin: 2px;
+}
+
+.bottom {
+    align-items: center;
+    background-color: rgb(49, 49, 49);
+    border-radius: 30% 30% 0 0;
+    display: flex;
+    flex-flow: column nowrap;
+    height: 50vh;
+    justify-content: center;
+    width: 100%;
+}
+
+.bottom p {
+    color: whitesmoke;
+}
+
+.box {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    font-size: 4.5rem;
+    border-radius: 4px;
+    background-color: aqua;
+    height: 50%;
+    width: 10%;
+    transition: transform 0.6s ease-in-out 0.2s;
+}
+
+.flip {
+    transform: rotate(720deg);
+}
+
+#play {
+    background-color: bisque;
+    color: black;
+    font-size: 1.5rem;
+    margin: 30px;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
