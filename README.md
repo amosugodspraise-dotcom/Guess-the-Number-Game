@@ -6,7 +6,7 @@ The game challenges players to guess a randomly generated number using hints pro
 
 ## 🚀 Live Demo
 
-[Play the Game](https://YOUR-USERNAME.github.io/Guess-the-Number/)
+[Play the Game](https://amosugodspraise-dotcom.github.io/Guess-the-Number-)
 
 ## 🛠️ Technologies Used
 
